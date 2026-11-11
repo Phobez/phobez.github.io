@@ -5,6 +5,7 @@ import { ThemeControl } from "./theme-control";
 const navigation = [
   { href: "/software", label: "Software" },
   { href: "/games", label: "Games" },
+  { href: "/worlds", label: "Worlds" },
   { href: "/#disciplines", label: "Work" },
   { href: "/#selected-work", label: "Selected work" },
   { href: "/#about", label: "About" },
